@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yuzril Abuwandi | Mahasiswa TF</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <!-- TUGAS 14: LOGO IDENTITAS KAMU -->
+        <a href="#home" class="logo">YA. PORTO<span>FOLIO</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Projects</a>
+          <!-- KEMBANGAN: LINK KE HALAMAN SEVEN SUMMITS -->
+          <a href="Journey.html"> MY JOURNEY</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <a href="#contact" class="nav-button"
+            >Let's Talk <i class="fas fa-arrow-right"></i
+          ></a>
+          <!-- TUGAS 20: FITUR MANDIRI 1 - DARK MODE -->
+          <button class="dark-btn" id="darkToggle">🌙 Dark</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome"> WELCOME TO MY PORTFOLIO</span>
+          <!-- TUGAS 14: NAMA + PROFESI + DESKRIPSI -->
+          <h1>Hello, I'm<br /><span>Yuzril Abuwandi</span></h1>
+          <h2>Mahasiswa TF | 25TF039</h2>
+          <p>
+            <b>Hallo,</b> Akhirnya mampir juga ke webku<br />
+            Mahasiswa Teknologi Informasi yang tertarik di bidang Pemrograman Web, Database, dan
+            pengembangan aplikasi. Saat ini fokus belajar HTML, CSS,
+            JavaScript, Python, dan SQL lewat praktikum Pemrograman Web.
+            Kalau capek ngoding, healingnya bukan tidur, tapi
+            <b>NAIK GUNUNG DI SEKITARAN LOMBOK!</b> 
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <!-- KEMBANGAN: TOMBOL KE SEVEN SUMMITS -->
+            <a href="Journey.html" class="btn-outline"> MY JOURNEY</a>
+          </div>
+          <!-- TUGAS 18: MINIMAL 2 PROFIL PROFESIONAL -->
+          <div class="social-links">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://linkedin.com/"
+              target="_blank"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/abwndii/"
+              target="_blank"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <!-- TUGAS 18: EMAIL - DIBUKA LEWAT GMAIL BIAR BISA DIKLIK -->
+            <a
+              href="https://mail.google.com/mail/?view=cm&to=zrlwan07@gmail.com"
+              target="_blank"
+              aria-label="Email"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <!-- TUGAS 14: FOTO PROFIL -->
+          <img
+            src="assets/images/ZRIL.jpg"
+            alt="Foto Yuzril Abuwandi"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user"></i><span>Foto Yuzril Abuwandi</span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div><strong>Mahasiswa Teknologi Informasi</strong><small>25TF039 </small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <!-- TUGAS 14: DESKRIPSI DIRI -->
+            <h3>HALO, Mahasiswa TF yang suka ngoding web & Hiking.</h3>
+            <p>
+              Saya Yuzril Abuwandi, mahasiswa TF NIM 25TF039. Saya suka
+              membuat website yang sederhana, responsif, dan bermanfaat. Lewat
+              tugas praktikum ini, saya belajar membuat portofolio dari nol
+              sampai bisa dibuka di HP dan laptop.
+            </p>
+            <p>
+              Fokus saya saat ini: Pemrograman Web, Basis Data, dan Logika
+              Pemrograman. Kalau weekend, hilang ke gunung. Hidup harus
+              seimbang kan? Di depan laptop pusing, di atas gunung langsung
+              <b>LEGAA TANPA MIKIRIN TUGAS PRAKTIKUM</b> 
+            </p>
+            <p>
+              <b>Keterangan Hobi:</b> Buat saya, naik gunung itu kayak ngoding:
+              <b>capek di jalan, tapi puas pas sampe puncak.</b> Belajar truss,
+              BIAR HEALINGNYA KE PUNCAK NTB! 
+            </p>
+            <!-- TUGAS 20: FITUR MANDIRI 2 - DOWNLOAD CV -->
+            <a
+              href="assets/images/cv-yuzril.jpg"
+              download="CV-Yuzril-Abuwandi.jpg"
+              class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+            <a href="Journey.html" class="btn-outline" style="margin-left:10px"> MY JOURNEY</a>
+          </div>
+          <div class="about-details">
+            <!-- TUGAS 14: DATA DIRI -->
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div>
+                <small>Nama Lengkap</small><strong>Yuzril Abuwandi</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-id-card"></i>
+              <div><small>NIM</small><strong>25TF039</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <div><small>Profesi</small><strong>Mahasiswa TF</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <small>Pendidikan</small
+                ><strong>Teknologi Informasi (S1)</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <small>Lokasi</small><strong>Lingsar, Lombok Barat</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <small>Email</small><strong>zrlwan07@gmail.com</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fab fa-instagram"></i>
+              <div>
+                <small>Instagram</small
+                ><strong>𝔃𝓻𝓲𝓮𝓵𝓵 (@abwndii)</strong>
+              </div>
+            </div>
+            <!-- KEMBANGAN: HOBI NAIK GUNUNG -->
+            <div class="detail-item">
+              <i class="fas fa-mountain"></i>
+              <div>
+                <small>Hobi</small><strong>Hiking</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <small>Website</small><strong>yuzrilabuwandi.github.io</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEMBANGAN: TEASER SEVEN SUMMITS - NYAMBUNG KE seven-summits.html -->
+    <section class="section" id="gunung-teaser" style="padding-top:0">
+      <div class="container">
+        <div class="contact-box" style="text-align:left">
+          <span>⛰️ MY HOBBY | Hiking</span>
+          <h2> MY JOURNEY</h2>
+          <p><b>Keterangan:</b> Ini bukan cuma hobi, ini healingku.</p>
+          <a href="Journey.html" class="btn-primary">Buka Halaman "MY JOURNEY" <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUGAS 15: MINIMAL 4 KEAHLIAN -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Professional <strong>Skills</strong></h2>
+          <p>Kompetensi yang saya kembangkan selama kuliah.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>HTML & CSS</h3>
+            <p>
+              Membuat struktur dan desain website yang responsif untuk HP &
+              laptop.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-bolt"></i>
+            <h3>JavaScript</h3>
+            <p>
+              Menambahkan interaksi seperti filter, tombol, dan animasi
+              sederhana.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-database"></i>
+            <h3>SQL & Database</h3>
+            <p>
+              Membuat tabel, query SELECT, JOIN, dan GROUP BY untuk data
+              mahasiswa.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>
+              Logika pemrograman, olah data, dan program sederhana untuk tugas
+              kuliah.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-pen-nib"></i>
+            <h3>Desain UI / Canva</h3>
+            <p>
+              Mendesain tampilan website dan presentasi yang rapi dan mudah
+              dibaca.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-users"></i>
+            <h3>Kerja Tim & Presentasi</h3>
+            <p>
+              Terbiasa kerja kelompok, presentasi tugas, dan dokumentasi proyek.
+            </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUGAS 16: MINIMAL 2 PENGALAMAN -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Perjalanan pendidikan dan pengalaman saya.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2025 - Sekarang</span>
+            <h3>Mahasiswa TF</h3>
+            <h4>Universitas Teknologi Mataram - NIM 25TF039</h4>
+            <p>
+              Mempelajari Pemrograman Web, Basis Data, Algoritma, dan Sistem
+              Operasi. Aktif mengerjakan praktikum dan proyek kelompok. Saya
+              tidak mengikuti organisasi apapun, fokus kuliah.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>Peserta Praktikum Pemrograman Web</h3>
+            <h4>Mata Kuliah Praktikum</h4>
+            <p>
+              Membuat website portofolio, form, dan proyek web responsif
+              menggunakan HTML, CSS, dan JavaScript.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>Anggota Kelompok Proyek Web</h3>
+            <h4>Tugas Kelompok</h4>
+            <p>
+              Bekerja sama dalam kelompok untuk membagi tugas, membuat desain,
+              dan menyelesaikan proyek web tepat waktu.
+            </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUGAS 17: MINIMAL 3 PROYEK + TUGAS 20: FILTER -->
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY WORK</span>
+          <h2>Research & <strong>Projects</strong></h2>
+          <p>3 proyek saya - coba klik filter-nya!</p>
+        </div>
+        <!-- TUGAS 20: FITUR MANDIRI 3 - FILTER PROYEK -->
+        <div class="filter-wrap">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="data">Database</button>
+        </div>
+        <div class="research-grid" id="projectGrid">
+          <article class="research-card" data-cat="web">
+            <div class="research-icon"><i class="fas fa-globe"></i></div>
+            <span>WEB DEVELOPMENT</span>
+            <h3>Website Portofolio Pribadi</h3>
+            <p>
+              Website responsif ini untuk tugas Praktikum Pemrograman Web,
+              dibuat dengan HTML & CSS.
+            </p>
+            <a href="LATIHAN HYPERLINK.html">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card" data-cat="data">
+            <div class="research-icon"><i class="fas fa-database"></i></div>
+            <span>DATABASE</span>
+            <h3>Sistem Data Mahasiswa</h3>
+            <p>
+              Database untuk menampilkan mahasiswa per prodi & alamat
+              menggunakan query GROUP BY.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card" data-cat="web">
+            <div class="research-icon"><i class="fas fa-list-check"></i></div>
+            <span>DESAIN UI</span>
+            <h3>Desain UI To-Do List</h3>
+            <p>
+              Desain antarmuka untuk aplikasi To-Do List dengan fitur tambah
+              tugas, checklist, dan hapus tugas.
+            </p>
+            <a href="rental.html">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUGAS 18: KONTAK + PROFIL -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Work Together</h2>
+          <p>
+            <b>come on!</b> Terbuka untuk kolaborasi tugas, proyek kampus, dan belajar bareng,
+            atau Mau ngajak naik gunung bareng? GASS, khusus yang cowok yaaa!, aku dah punya Amalina.
+          </p>
+          <p>
+            <b>Nama:</b> Yuzril Abuwandi (25TF039) | <b>Email:</b>
+            zrlwan07@gmail.com | <b>Lokasi:</b> Lingsar, Lombok Barat
+          </p>
+          <a
+            href="https://mail.google.com/mail/?view=cm&to=zrlwan07@gmail.com"
+            target="_blank"
+            class="btn-primary"
+            >Kirim Email <i class="fas fa-paper-plane"></i
+          ></a>
+          <div class="contact-social">
+            <a href="https://github.com/" target="_blank"
+              ><i class="fab fa-github"></i> GitHub</a
+            >
+            <a href="https://linkedin.com/" target="_blank"
+              ><i class="fab fa-linkedin-in"></i> LinkedIn</a
+            >
+            <a href="https://www.instagram.com/abwndii/" target="_blank"
+              ><i class="fab fa-instagram"></i> 𝔃𝓻𝓲𝓮𝓵𝓵</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">YA<span>.</span> PORTOFOLIO</a>
+        <p>© 2026 Yuzril Abuwandi (25TF039). All Rights Reserved.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/"><i class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/abwndii/"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <!-- TUGAS 20: FILE JAVASCRIPT -  -->
+    <script src="assets/css/js/script.js"></script>
+  </body>
+</html>

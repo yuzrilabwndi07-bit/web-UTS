@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width-device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran</title>
+  </head>
+  <style>
+    body{
+        font-family: sans-serif;
+    }
+    fieldset{
+        width: 400px;
+        border-radius: 8px;
+        padding: 10px;
+    }
+    </style>
+  <body>
+    <form action="">
+      <fieldset style="width: 500; margin: auto">
+        <legend><h4 style="font-family: sans-serif; font-size: 16px; color: rgb(127, 159, 255);">Formulir Pendaftaran Siswa</h4></legend>
+        <table>
+          <tr>
+            <td>Nama Calon Siswa</td>
+            <td>:</td>
+            <td><input type="text" name="Ussername" /></td>
+          </tr>
+          <tr>
+            <td>Tempat/Tanggal Lahir</td>
+            <td>:</td>
+            <td><input type="text" name="tempat_lahir" /></td>
+            <td><input type="date" name="tgl_lahir" /></td>
+          </tr>
+          <tr>
+            <td>Agama</td>
+            <td>:</td>
+            <td>
+              <select id="agama" name="agama">
+                <option value="islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="buddha">Buddha</option>
+                <option value="hindu">Hindu</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Alamat</td>
+            <td>:</td>
+            <td><textarea></textarea></td>
+          </tr>
+          <tr>
+            <td>No.Telp/Hp</td>
+            <td>:</td>
+            <td><input type="text" /></td>
+          </tr>
+          <tr>
+            <td>Jenis Kelamin</td>
+            <td>:</td>
+            <td>
+              <input type="radio" id="laki" name="jk" value="laki-laki" />
+              <label for="laki">laki-laki</label>
+              <input type="radio" id="perempuan" name="jk" value="perempuan" />
+              <label for="perempuan">Perempuan</label>
+            </td>
+          </tr>
+          <tr>
+            <td>Hobi</td>
+            <td>:</td>
+            <td>
+              <input type="checkbox" id="membaca" name="hobi" value="membaca" />
+              <label for="membaca">Membaca</label>
+              <input
+                type="checkbox"
+                id="olahraga"
+                name="hobi"
+                value="olahraga"
+              />
+              <label for="olahraga">Olahraga</label>
+              <input type="checkbox" id="menulis" name="hobi" value="menulis" />
+              <label for="menulis">Menulis</label>
+            </td>
+          </tr>
+          <tr>
+            <td>Pas Foto</td>
+            <td>:</td>
+            <td><input type="file" id="foto" name="foto" /></td>
+          </tr>
+          <tr>
+            <td colspan="3">
+              <input type="submit" value="Submit" />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
